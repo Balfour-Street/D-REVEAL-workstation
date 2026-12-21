@@ -2,15 +2,31 @@
 
 **Follow an insider purchase from the filing to congressional disclosures, price history and a saved research report.**
 
-[Quick start](#quick-start) · [Research workflow](#research-workflow) · [Methods](docs/METHODS.md) · [Architecture](docs/ARCHITECTURE.md) · [MIT license](LICENSE)
+[Screenshots](#screenshots) · [Quick start](#quick-start) · [Research workflow](#research-workflow) · [Methods](docs/METHODS.md) · [Architecture](docs/ARCHITECTURE.md) · [MIT license](LICENSE)
 
-A CEO bought shares last week. A member of Congress also bought the stock. Were the purchases two days apart or two years apart? When could a reader first have known about both? How did the stock move after similar filings?
+[![Live radar with the 35-day insider purchase network and a selected $101.6K Eaton purchase](docs/screenshots/live-radar.jpg)](docs/screenshots/live-radar.jpg)
 
-D-REVEAL Workstation puts those questions on one local dashboard. [D-REVEAL](https://www.dreveal.io/) supplies the disclosures, company data, daily prices and futures signals. TypeScript calculates the results. An optional model can help investigate the evidence.
+The **Live radar** shows recent insider purchases. Select a purchase to see who bought shares, how much they spent and when the filing became public. [D-REVEAL](https://www.dreveal.io/) supplies the disclosures, company data, daily prices and futures signals. The workstation calculates returns locally. An optional model can help investigate the evidence.
 
 > **Access required** — The code is free under MIT. You need your own paid D-REVEAL API subscription and key to use the workstation. Check the [API documentation](https://www.dreveal.io/connectors/api/v1/docs) for current access, terms and limits. The app uses the API directly. No MCP configuration or AI subscription is required for the dashboards.
 
 Explore the source dashboards at [D-Insider](https://www.dreveal.io/d-insider), [Politicians Tracker](https://www.dreveal.io/d-politicians-tracker) and [Shadow Flow](https://www.dreveal.io/d-shadow-flow).
+
+## Screenshots
+
+In the Eaton (ETN) example above, the insider and congressional purchases happened **13 days apart**. Their disclosures were only **5 days apart**. Open any screenshot at full size to follow the dates through the workstation.
+
+| Convergence                                                                                                                                                                               | Congress                                                                                                                                            |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [![Eaton selected in the trade gap ranking, with the insider and congressional disclosure dates in the detail panel](docs/screenshots/convergence.jpg)](docs/screenshots/convergence.jpg) | [![Congress directory and David J. Taylor’s disclosure history with ETN highlighted](docs/screenshots/congress.jpg)](docs/screenshots/congress.jpg) |
+| Compare the two trade dates with the dates each purchase became public.                                                                                                                   | Open the member’s profile to check other reported purchases and sales in the same stock.                                                            |
+
+| Signal DNA                                                                                                                                                              | Shadow Flow                                                                                                                                                          |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [![Eaton’s three-month candlestick chart with filing markers, daily volume and historical reactions](docs/screenshots/signal-dna.jpg)](docs/screenshots/signal-dna.jpg) | [![Futures positioning reports for natural gas, metals and other markets with severity filters](docs/screenshots/shadow-flow.jpg)](docs/screenshots/shadow-flow.jpg) |
+| Locate the selected filing on the price chart and compare past 28-day returns with SPY.                                                                                 | Explore futures positioning separately by market, report date and event severity.                                                                                    |
+
+_Captured from the local workstation on December 21, 2026. The figures reflect the data available at capture time._
 
 ## Quick start
 
