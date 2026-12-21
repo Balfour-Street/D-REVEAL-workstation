@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.vite/
+coverage/
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+.local/
+*.sqlite*
+*.tsbuildinfo
+*.bak
+
+# Local artwork outside the source distribution
+/D-REVEAL-logo.png
+/logo_fp.png
