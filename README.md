@@ -1,3 +1,14 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/D-REVEAL.png">
+    <img src="./assets/D-REVEAL.svg" width="340" alt="D-REVEAL">
+  </picture>
+</p>
+
+<p align="center">
+  By <a href="https://balfourstreet.com/">Balfour Street</a> · Windows · Linux · macOS
+</p>
+
 # D-REVEAL-workstation
 
 **Follow an insider purchase from the filing to congressional disclosures, price history and a saved research report.**
